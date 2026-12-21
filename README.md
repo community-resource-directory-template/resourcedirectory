@@ -72,4 +72,4 @@ Resource data you load is separate from this code. Credit the organization that 
 
 ## Author
 
-**[Copyright Holder]**
+**James Rekowski**

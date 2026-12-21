@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this template, please cite it as below."
+title: "Community Resource Directory Template"
+type: software
+authors:
+  - family-names: Rekowski
+    given-names: James
+    affiliation: "Ohio University Heritage College of Osteopathic Medicine"
+license: MIT
+repository-code: "https://github.com/community-resource-directory-template/resourcedirectory"
+version: 1.0.0
+date-released: 2026-12-21
