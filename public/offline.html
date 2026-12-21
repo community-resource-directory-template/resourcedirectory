@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0A2342" />
+    <title>Offline — [Site Name]</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; }
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px 16px;
+        background: #F7F4EF;
+        color: #2E2B27;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      .card {
+        max-width: 420px;
+        width: 100%;
+        text-align: center;
+        background: #fff;
+        border: 1.5px solid #E2DED7;
+        border-radius: 12px;
+        padding: 36px 28px;
+        box-shadow: 0 4px 20px rgba(10, 35, 66, 0.06);
+      }
+      .icon {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto 18px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #009CC4, #0077A8);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.75rem;
+      }
+      h1 {
+        color: #0A2342;
+        font-size: 1.35rem;
+        line-height: 1.3;
+        margin-bottom: 10px;
+      }
+      p {
+        font-size: 0.9rem;
+        color: #5C5650;
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+      a {
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 8px;
+        background: #0A2342;
+        color: #fff;
+        font-size: 0.88rem;
+        font-weight: 600;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="icon" aria-hidden="true">📡</div>
+      <h1>You're offline</h1>
+      <p>
+        [Site Name] needs an internet connection the first time you open it.
+        If you've used the app before, try again — your last saved directory may still load.
+      </p>
+      <a href="/">Try again</a>
+    </div>
+  </body>
+</html>
